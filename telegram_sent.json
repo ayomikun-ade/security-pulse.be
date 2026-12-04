@@ -82,7 +82,9 @@
     "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
     "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
-    "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account"
+    "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+    "KEV:CVE-2026-139934",
+    "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
   ],
   "subscribers": [],
   "last_update_id": 805569148
