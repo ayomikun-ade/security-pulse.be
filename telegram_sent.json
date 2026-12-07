@@ -84,7 +84,18 @@
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
     "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
     "KEV:CVE-2026-139934",
-    "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+    "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+    "KEV:CVE-2026-145693",
+    "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+    "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+    "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+    "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+    "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+    "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+    "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+    "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
+    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
   ],
   "subscribers": [],
   "last_update_id": 805569148
