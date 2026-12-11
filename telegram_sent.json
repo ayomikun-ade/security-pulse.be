@@ -116,7 +116,22 @@
     "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
     "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
     "https://isc.sans.edu/diary/rss/33592",
-    "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "KEV:CVE-2026-147577",
+    "KEV:CVE-2026-105519",
+    "https://securityaffairs.com/205030/security/microsoft-december-patch-tuesday-fixes-1329-vulnerabilities-including-two-zero-days.html",
+    "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+    "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+    "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+    "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+    "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+    "https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html",
+    "https://securityaffairs.com/205175/hacking/apache-http-server-2-4-72-fixes-critical-flaw-and-13-additional-vulnerabilities.html",
+    "https://hackread.com/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers/",
+    "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
   ],
   "subscribers": [],
   "last_update_id": 805569148
