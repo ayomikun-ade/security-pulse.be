@@ -131,7 +131,22 @@
     "https://securityaffairs.com/205197/hacking/fortinet-fixes-critical-fortimanager-flaw-exploited-in-the-wild.html",
     "https://securityaffairs.com/205175/hacking/apache-http-server-2-4-72-fixes-critical-flaw-and-13-additional-vulnerabilities.html",
     "https://hackread.com/hackers-exploit-nemesiis-flaw-breach-microsoft-iis-servers/",
-    "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+    "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+    "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+    "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+    "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+    "https://isc.sans.edu/diary/rss/33602",
+    "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html",
+    "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+    "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+    "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+    "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+    "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+    "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+    "https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
   ],
   "subscribers": [],
   "last_update_id": 805569148
