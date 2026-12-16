@@ -172,7 +172,17 @@
     "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
     "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
     "https://isc.sans.edu/diary/rss/33626",
-    "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html"
+    "https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
+    "KEV:CVE-2022-32793",
+    "KEV:CVE-2022-26771",
+    "KEV:CVE-2024-3157",
+    "KEV:CVE-2025-54249",
+    "KEV:CVE-2024-38474",
+    "KEV:CVE-2023-45648",
+    "KEV:CVE-2026-142383",
+    "KEV:CVE-2026-131524",
+    "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
   ],
   "subscribers": [],
   "last_update_id": 805569148
