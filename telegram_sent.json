@@ -197,7 +197,11 @@
     "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
     "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
     "https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
-    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+    "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+    "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+    "https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
   ],
   "subscribers": [],
   "last_update_id": 805569148
